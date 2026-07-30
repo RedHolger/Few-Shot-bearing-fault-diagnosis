@@ -1,0 +1,16 @@
+# Dataset configuration
+dataset: cwru
+data_dir: data/CWRU_Numpy
+sampling_rate: 12000
+window_size: 2048
+hop_length: 1024
+
+# Fault types used for training
+fault_types:
+  - normal
+  - inner_race
+  - outer_race
+  - ball
+
+# Leave-one-fault-out evaluation
+unseen_fault: ball  # fault held out during training for generalization test

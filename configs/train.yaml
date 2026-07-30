@@ -1,0 +1,26 @@
+# Training configuration
+seed: 42
+num_epochs: 30
+episodes_per_epoch: 500
+val_episodes: 200
+log_interval: 1
+save_interval: 10
+
+# Optimizer
+optimizer: adam
+learning_rate: 0.001
+weight_decay: 0.0001
+scheduler:
+  type: step
+  step_size: 30
+  gamma: 0.5
+
+# Few-shot params
+n_way: 3
+k_shot: 5
+k_query: 15
+
+# Experiment tracking
+use_tensorboard: true
+use_mlflow: true
+experiment_name: prototypical_cwru_5shot

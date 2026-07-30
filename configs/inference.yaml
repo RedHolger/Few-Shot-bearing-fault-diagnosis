@@ -1,0 +1,6 @@
+# Inference configuration
+checkpoint: experiments/saved_models/best.pt
+device: cpu
+top_k: 5  # number of nearest support samples to retrieve
+confidence_threshold: 0.6
+use_embedding_retrieval: true
